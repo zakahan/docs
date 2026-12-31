@@ -1,0 +1,882 @@
+# AgentKit Documents
+
+## Docs
+
+- [概述](/docs/productions/veadk/preview/zh/index)
+- [更新日志](/docs/productions/veadk/preview/zh/changelog)
+- [安装](/docs/productions/veadk/preview/zh/get-started/installation)
+- [快速开始](/docs/productions/veadk/preview/zh/get-started/quickstart)
+- [模型](/docs/productions/veadk/preview/zh/components/agent/model)
+- [运行时](/docs/productions/veadk/preview/zh/components/agent/runtime)
+- [多智能体协作](/docs/productions/veadk/preview/zh/components/agent/multi-agent)
+- [工作流编排](/docs/productions/veadk/preview/zh/components/agent/workflow)
+- [系统提示词](/docs/productions/veadk/preview/zh/components/agent/system-prompt)
+- [提示词管理](/docs/productions/veadk/preview/zh/components/agent/prompt-management)
+- [结构化输出](/docs/productions/veadk/preview/zh/components/agent/structured-output)
+- [技能](/docs/productions/veadk/preview/zh/components/agent/skills)
+- [远端沙箱智能体](/docs/productions/veadk/preview/zh/components/agent/remote-sandbox-agent)
+- [执行引擎](/docs/productions/veadk/preview/zh/components/execution-engine/index)
+- [概述](/docs/productions/veadk/preview/zh/components/tools/index)
+- [自定义工具](/docs/productions/veadk/preview/zh/components/tools/custom-function)
+- [网页搜索](/docs/productions/veadk/preview/zh/components/tools/web-search)
+- [火山引擎搜索](/docs/productions/veadk/preview/zh/components/tools/vesearch)
+- [网页读取](/docs/productions/veadk/preview/zh/components/tools/link-reader)
+- [网页抓取](/docs/productions/veadk/preview/zh/components/tools/web-fetch)
+- [图像生成](/docs/productions/veadk/preview/zh/components/tools/image-generate)
+- [图像编辑](/docs/productions/veadk/preview/zh/components/tools/image-edit)
+- [视频生成](/docs/productions/veadk/preview/zh/components/tools/video-generate)
+- [语音合成](/docs/productions/veadk/preview/zh/components/tools/text-to-speech)
+- [语音识别](/docs/productions/veadk/preview/zh/components/tools/speech-to-text)
+- [HTTP 请求](/docs/productions/veadk/preview/zh/components/tools/http-request)
+- [文档解析](/docs/productions/veadk/preview/zh/components/tools/document-parse)
+- [文档生成](/docs/productions/veadk/preview/zh/components/tools/doc-generate)
+- [思维导图生成](/docs/productions/veadk/preview/zh/components/tools/mindmap-generate)
+- [二维码生成](/docs/productions/veadk/preview/zh/components/tools/qrcode-generate)
+- [图片转换](/docs/productions/veadk/preview/zh/components/tools/image-transform)
+- [图片理解](/docs/productions/veadk/preview/zh/components/tools/image-understand)
+- [文字识别](/docs/productions/veadk/preview/zh/components/tools/ocr)
+- [计算器](/docs/productions/veadk/preview/zh/components/tools/calculator)
+- [日期时间](/docs/productions/veadk/preview/zh/components/tools/datetime)
+- [Bash 工具集](/docs/productions/veadk/preview/zh/components/tools/bash-toolset)
+- [代码沙箱](/docs/productions/veadk/preview/zh/components/tools/code-sandbox)
+- [远程技能代理](/docs/productions/veadk/preview/zh/components/tools/remote-skills)
+- [技能任务](/docs/productions/veadk/preview/zh/components/tools/skill-tasks)
+- [动态智能体委派](/docs/productions/veadk/preview/zh/components/tools/dynamic-agent)
+- [手机操作](/docs/productions/veadk/preview/zh/components/tools/mobile-run)
+- [桌面操作](/docs/productions/veadk/preview/zh/components/tools/computer-use)
+- [MCP Router](/docs/productions/veadk/preview/zh/components/tools/mcp-router)
+- [飞书 Lark MCP](/docs/productions/veadk/preview/zh/components/tools/lark)
+- [LAS 数据湖](/docs/productions/veadk/preview/zh/components/tools/las)
+- [视频云 MCP](/docs/productions/veadk/preview/zh/components/tools/vod)
+- [Supabase 工具集](/docs/productions/veadk/preview/zh/components/tools/supabase)
+- [可信 MCP 工具集](/docs/productions/veadk/preview/zh/components/tools/trusted-mcp)
+- [自定义 MCP Server](/docs/productions/veadk/preview/zh/components/tools/custom-mcp)
+- [知识库检索](/docs/productions/veadk/preview/zh/components/tools/load-knowledgebase)
+- [长期记忆检索](/docs/productions/veadk/preview/zh/components/tools/load-memory)
+- [概览](/docs/productions/veadk/preview/zh/components/session/index)
+- [使用本地内存](/docs/productions/veadk/preview/zh/components/session/local)
+- [使用 SQLite 存储](/docs/productions/veadk/preview/zh/components/session/sqlite)
+- [使用 MySQL 存储](/docs/productions/veadk/preview/zh/components/session/mysql)
+- [使用 PostgreSQL 存储](/docs/productions/veadk/preview/zh/components/session/postgresql)
+- [长期记忆](/docs/productions/veadk/preview/zh/components/memory/index)
+- [使用本地内存](/docs/productions/veadk/preview/zh/components/memory/local)
+- [使用 VikingDB 存储](/docs/productions/veadk/preview/zh/components/memory/vikingdb)
+- [使用 mem0 存储](/docs/productions/veadk/preview/zh/components/memory/mem0)
+- [使用 OpenSearch 存储](/docs/productions/veadk/preview/zh/components/memory/opensearch)
+- [使用 Redis 存储](/docs/productions/veadk/preview/zh/components/memory/redis)
+- [使用 OpenViking 存储](/docs/productions/veadk/preview/zh/components/memory/openviking)
+- [使用 TOS ContextBucket 存储](/docs/productions/veadk/preview/zh/components/memory/tos-context)
+- [概述](/docs/productions/veadk/preview/zh/components/knowledge/index)
+- [使用本地内存存储](/docs/productions/veadk/preview/zh/components/knowledge/local)
+- [使用 OpenSearch 存储](/docs/productions/veadk/preview/zh/components/knowledge/opensearch)
+- [使用 Redis 存储](/docs/productions/veadk/preview/zh/components/knowledge/redis)
+- [使用 TOS 向量库存储](/docs/productions/veadk/preview/zh/components/knowledge/tos-vector)
+- [使用 VikingDB 知识库存储](/docs/productions/veadk/preview/zh/components/knowledge/viking)
+- [使用 Milvus 存储](/docs/productions/veadk/preview/zh/components/knowledge/milvus)
+- [使用 OpenViking 存储](/docs/productions/veadk/preview/zh/components/knowledge/openviking)
+- [使用 Context Search 存储](/docs/productions/veadk/preview/zh/components/knowledge/context-search)
+- [概述](/docs/productions/veadk/preview/zh/components/observability/index)
+- [应用日志](/docs/productions/veadk/preview/zh/components/observability/logging)
+- [APMPlus](/docs/productions/veadk/preview/zh/components/observability/apmplus)
+- [Cozeloop](/docs/productions/veadk/preview/zh/components/observability/cozeloop)
+- [TLS 日志服务](/docs/productions/veadk/preview/zh/components/observability/tls)
+- [内存导出器](/docs/productions/veadk/preview/zh/components/observability/inmemory)
+- [概述](/docs/productions/veadk/preview/zh/components/extensions/index)
+- [Harness](/docs/productions/veadk/preview/zh/components/extensions/harness)
+- [飞书](/docs/productions/veadk/preview/zh/components/extensions/feishu-channel)
+- [概述](/docs/productions/veadk/preview/zh/components/frontend/index)
+- [VeADK Web](/docs/productions/veadk/preview/zh/components/frontend/veadk-web)
+- [AgentKit Studio](/docs/productions/veadk/preview/zh/components/frontend/agentkit-studio)
+- [概述](/docs/productions/veadk/preview/zh/components/security/index)
+- [入站认证](/docs/productions/veadk/preview/zh/components/security/inbound)
+- [出站认证](/docs/productions/veadk/preview/zh/components/security/outbound)
+- [可信 MCP](/docs/productions/veadk/preview/zh/components/security/trusted-mcp)
+- [内容安全护栏](/docs/productions/veadk/preview/zh/components/security/content-safety)
+- [部署到 AgentKit](/docs/productions/veadk/preview/zh/deploy/agentkit)
+- [部署 MPA 智能体](/docs/productions/veadk/preview/zh/deploy/mpa)
+- [Harness 服务部署](/docs/productions/veadk/preview/zh/deploy/harness)
+- [概述](/docs/productions/veadk-java/preview/zh/index)
+- [更新日志](/docs/productions/veadk-java/preview/zh/changelog)
+- [安装](/docs/productions/veadk-java/preview/zh/get-started/installation)
+- [快速开始](/docs/productions/veadk-java/preview/zh/get-started/quickstart)
+- [模型与智能体](/docs/productions/veadk-java/preview/zh/components/agent/model)
+- [Runner 与执行](/docs/productions/veadk-java/preview/zh/components/agent/runtime)
+- [工具](/docs/productions/veadk-java/preview/zh/components/tools/index)
+- [短期会话](/docs/productions/veadk-java/preview/zh/components/session/index)
+- [长期记忆](/docs/productions/veadk-java/preview/zh/components/memory/index)
+- [知识库](/docs/productions/veadk-java/preview/zh/components/knowledge/index)
+- [可观测](/docs/productions/veadk-java/preview/zh/components/observability/index)
+- [部署到 AgentKit](/docs/productions/veadk-java/preview/zh/deploy/agentkit)
+- [概述](/docs/productions/veadk-go/preview/zh/index)
+- [更新日志](/docs/productions/veadk-go/preview/zh/changelog)
+- [安装](/docs/productions/veadk-go/preview/zh/get-started/installation)
+- [快速开始](/docs/productions/veadk-go/preview/zh/get-started/quickstart)
+- [模型与智能体](/docs/productions/veadk-go/preview/zh/components/agent/model)
+- [Runner 与执行](/docs/productions/veadk-go/preview/zh/components/agent/runtime)
+- [Workflow 编排](/docs/productions/veadk-go/preview/zh/components/agent/workflow)
+- [工具](/docs/productions/veadk-go/preview/zh/components/tools/index)
+- [短期会话](/docs/productions/veadk-go/preview/zh/components/session/index)
+- [长期记忆](/docs/productions/veadk-go/preview/zh/components/memory/index)
+- [知识库](/docs/productions/veadk-go/preview/zh/components/knowledge/index)
+- [可观测](/docs/productions/veadk-go/preview/zh/components/observability/index)
+- [部署到 AgentKit](/docs/productions/veadk-go/preview/zh/deploy/agentkit)
+- [概述](/docs/productions/agentkit-cli/preview/zh/index)
+- [更新日志](/docs/productions/agentkit-cli/preview/zh/changelog)
+- [快速开始](/docs/productions/agentkit-cli/preview/zh/quickstart)
+- [agentkit.yaml](/docs/productions/agentkit-cli/preview/zh/agentkit-yaml)
+- [检查更新](/docs/productions/agentkit-cli/preview/zh/commands/upgrade)
+- [查看命令树](/docs/productions/agentkit-cli/preview/zh/commands/tree)
+- [管理随包技能](/docs/productions/agentkit-cli/preview/zh/commands/onboard)
+- [概述](/docs/productions/agentkit-cli/preview/zh/commands)
+- [初始化项目](/docs/productions/agentkit-cli/preview/zh/commands/init)
+- [配置](/docs/productions/agentkit-cli/preview/zh/commands/config)
+- [构建](/docs/productions/agentkit-cli/preview/zh/commands/build)
+- [部署](/docs/productions/agentkit-cli/preview/zh/commands/deploy)
+- [启动发布](/docs/productions/agentkit-cli/preview/zh/commands/launch)
+- [状态](/docs/productions/agentkit-cli/preview/zh/commands/status)
+- [发布](/docs/productions/agentkit-cli/preview/zh/commands/release)
+- [销毁运行时](/docs/productions/agentkit-cli/preview/zh/commands/destroy)
+- [共享聊天](/docs/productions/agentkit-cli/preview/zh/commands/chat)
+- [调用运行时](/docs/productions/agentkit-cli/preview/zh/commands/invoke)
+- [迁移已有智能体](/docs/productions/agentkit-cli/preview/zh/commands/migrate)
+- [评测连接与工作空间](/docs/productions/agentkit-cli/preview/zh/commands/eval/workspace)
+- [评测数据集](/docs/productions/agentkit-cli/preview/zh/commands/eval/dataset)
+- [评估器与发布版本](/docs/productions/agentkit-cli/preview/zh/commands/eval/evaluator)
+- [评测目标](/docs/productions/agentkit-cli/preview/zh/commands/eval/target)
+- [实验、执行与报告](/docs/productions/agentkit-cli/preview/zh/commands/eval/experiment)
+- [查看评测后端 · 旧版命令](/docs/productions/agentkit-cli/preview/zh/commands/eval-legacy/backend)
+- [管理评测集 · 旧版命令](/docs/productions/agentkit-cli/preview/zh/commands/eval-legacy/dataset)
+- [管理评估器 · 旧版命令](/docs/productions/agentkit-cli/preview/zh/commands/eval-legacy/evaluator)
+- [管理评测目标 · 旧版命令](/docs/productions/agentkit-cli/preview/zh/commands/eval-legacy/target)
+- [运行评测实验 · 旧版命令](/docs/productions/agentkit-cli/preview/zh/commands/eval-legacy/run)
+- [查看实验与结果 · 旧版命令](/docs/productions/agentkit-cli/preview/zh/commands/eval-legacy/experiment)
+- [管理运行时](/docs/productions/agentkit-cli/preview/zh/commands/runtime)
+- [管理知识库](/docs/productions/agentkit-cli/preview/zh/commands/knowledge)
+- [管理记忆库](/docs/productions/agentkit-cli/preview/zh/commands/memory)
+- [管理 Model Gateway](/docs/productions/agentkit-cli/preview/zh/commands/model-gateway)
+- [管理 MCP 服务](/docs/productions/agentkit-cli/preview/zh/commands/mcp)
+- [使用沙箱](/docs/productions/agentkit-cli/preview/zh/commands/sandbox)
+- [管理项目环境](/docs/productions/agentkit-cli/preview/zh/commands/env)
+- [管理平台技能与本地技能包](/docs/productions/agentkit-cli/preview/zh/commands/skill)
+- [Harness](/docs/productions/agentkit-cli/preview/zh/commands/harness)
+- [鉴权与登录](/docs/productions/agentkit-cli/preview/zh/commands/auth)
+- [查看文档](/docs/productions/agentkit-cli/preview/zh/commands/docs)
+- [用户管理](/docs/productions/agentkit-cli/preview/zh/commands/user)
+- [部门管理](/docs/productions/agentkit-cli/preview/zh/commands/department)
+- [用户组管理](/docs/productions/agentkit-cli/preview/zh/commands/group)
+- [Harness 定时任务](/docs/productions/agentkit-cli/preview/zh/commands/harness-cronjob)
+- [连接本机与 Studio](/docs/productions/agentkit-cli/preview/zh/commands/local)
+- [运行压测](/docs/productions/agentkit-cli/preview/zh/commands/loadtest)
+- [Harness Infra 资源与配置](/docs/productions/agentkit-cli/preview/zh/commands/harness-infra)
+- [环境、镜像与 Devbox](/docs/productions/agentkit-cli/preview/zh/commands/harness-infra-devbox)
+- [会话与事件](/docs/productions/agentkit-cli/preview/zh/commands/harness-infra-sessions)
+- [构建产品 CLI](/docs/productions/agentkit-cli/preview/zh/commands/cli)
+- [配置 OAuth 身份提供方](/docs/productions/agentkit-cli/preview/zh/commands/identity-provider)
+- [管理独立环境资源](/docs/productions/agentkit-cli/preview/zh/commands/environment-resource)
+- [运行评测并导出报告](/docs/productions/agentkit-cli/preview/zh/workflows/evaluation)
+- [高代码智能体](/docs/productions/agentkit-cli/preview/zh/workflows/high-code)
+- [使用 Harness](/docs/productions/agentkit-cli/preview/zh/workflows/harness)
+- [部署带 SSO 登录的前端](/docs/productions/agentkit-cli/preview/zh/workflows/frontend-sso)
+- [接入飞书机器人](/docs/productions/agentkit-cli/preview/zh/workflows/feishu)
+- [使用 Codex 沙箱开发应用](/docs/productions/agentkit-cli/preview/zh/workflows/codex-sandbox)
+- [AgentKit Studio 概述](/docs/productions/agentkit-studio/preview/zh/index)
+- [安装与部署](/docs/productions/agentkit-studio/preview/zh/installation)
+- [创建并调试智能体](/docs/productions/agentkit-studio/preview/zh/first-agent)
+- [工作区与插件](/docs/productions/agentkit-studio/preview/zh/workspaces-and-plugins)
+- [评测与自动化](/docs/productions/agentkit-studio/preview/zh/evaluation-and-automation)
+- [调用协议与集成](/docs/productions/agentkit-studio/preview/zh/api-access)
+- [BFF 接口列表](/docs/productions/agentkit-studio/preview/zh/api-references/bff)
+- [智能体与对话接口](/docs/productions/agentkit-studio/preview/zh/api-references/agents-and-chat)
+- [工作区与扩展接口](/docs/productions/agentkit-studio/preview/zh/api-references/workspaces-and-extensions)
+- [评测与自动化接口](/docs/productions/agentkit-studio/preview/zh/api-references/evaluation-and-automation)
+- [Agent API Server 概述](/docs/productions/api-reference/preview/zh/agent-api-server/overview)
+- [健康检查](/docs/productions/api-reference/preview/zh/agent-api-server/health): 检查服务是否可响应，成功返回 status 为 ok
+- [获取服务版本](/docs/productions/api-reference/preview/zh/agent-api-server/version): 返回 Google ADK 版本、运行语言及语言版本
+- [列出应用](/docs/productions/api-reference/preview/zh/agent-api-server/list-apps): 默认返回应用名称数组；detailed=true 时返回 apps 对象及应用详细信息
+- [获取应用信息](/docs/productions/api-reference/preview/zh/agent-api-server/get-app-info): 实验性接口，返回应用与根智能体信息；根智能体不是 LlmAgent 时返回 400
+- [创建会话](/docs/productions/api-reference/preview/zh/agent-api-server/create-session): 请求体可省略；未提供 sessionId 时生成随机会话 ID，可设置初始状态和事件
+- [列出会话](/docs/productions/api-reference/preview/zh/agent-api-server/list-sessions): 返回指定应用与用户的会话，过滤评测运行生成的会话
+- [获取会话](/docs/productions/api-reference/preview/zh/agent-api-server/get-session): 返回会话状态与事件；会话不存在时返回 404
+- [更新会话状态](/docs/productions/api-reference/preview/zh/agent-api-server/update-session): 以 stateDelta 更新会话状态并保存状态更新事件，不运行智能体
+- [删除会话](/docs/productions/api-reference/preview/zh/agent-api-server/delete-session): 删除指定应用和用户的会话，成功返回 JSON null
+- [运行智能体](/docs/productions/api-reference/preview/zh/agent-api-server/run): 执行一次调用，完成后以 JSON 数组返回全部事件；streaming 不改变此接口的响应格式
+
+默认需先创建会话；启用 `--auto_create_session` 后可自动创建。`appName` 可在设置 `ADK_DEFAULT_APP_NAME` 时省略
+- [流式运行智能体](/docs/productions/api-reference/preview/zh/agent-api-server/run-sse): 以 text/event-stream 返回事件，每条消息使用 data: 加 JSON 事件；streaming=true 时请求模型的增量流式输出
+
+`streaming` 默认 false，此时仍使用 SSE 传输完整事件。成功流中的 JSON 事件使用 Event 结构；流已开始后的错误以 `data: {"error":"..."}` 发送。使用 `curl -N` 查看实时输出；交互式请求面板不保证逐事件展示
+
+默认需先创建会话；启用 `--auto_create_session` 后可自动创建。`appName` 可在设置 `ADK_DEFAULT_APP_NAME` 时省略
+- [保存制品](/docs/productions/api-reference/preview/zh/agent-api-server/save-artifact): 以 Part 保存制品的新版本，返回版本号、URI 和元数据
+- [列出制品](/docs/productions/api-reference/preview/zh/agent-api-server/list-artifacts): 返回当前会话中的制品名称数组
+- [读取最新制品](/docs/productions/api-reference/preview/zh/agent-api-server/get-artifact): 省略 version 时返回最新版本的 Part，提供 version 查询参数时返回指定版本；制品或版本不存在时返回 404
+- [列出制品版本](/docs/productions/api-reference/preview/zh/agent-api-server/list-artifact-versions): 返回制品的版本号数组
+- [读取指定制品版本](/docs/productions/api-reference/preview/zh/agent-api-server/get-artifact-version): 按版本号读取制品内容；不存在时返回 404
+- [列出制品版本元数据](/docs/productions/api-reference/preview/zh/agent-api-server/list-artifact-metadata): 返回所有版本的元数据，createTime 使用 Unix 时间戳，单位为秒
+- [获取制品版本元数据](/docs/productions/api-reference/preview/zh/agent-api-server/get-artifact-metadata): 返回指定版本的 URI、创建时间、MIME 类型与自定义元数据
+- [删除制品](/docs/productions/api-reference/preview/zh/agent-api-server/delete-artifact): 删除指定制品及其版本，成功返回 JSON null
+- [将会话写入记忆](/docs/productions/api-reference/preview/zh/agent-api-server/update-memory): 将 sessionId 对应会话交给配置的记忆服务处理；成功返回 JSON null
+- [创建评测集](/docs/productions/api-reference/preview/zh/agent-api-server/create-eval-set): 使用 evalSet.eval_set_id 创建空评测集；本接口不会导入请求中的 eval_cases，添加用例需调用相应接口
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [列出评测集](/docs/productions/api-reference/preview/zh/agent-api-server/list-eval-sets): 返回 evalSetIds 数组；应用没有评测集时数组为空
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [从会话添加评测用例](/docs/productions/api-reference/preview/zh/agent-api-server/add-session-to-eval-set): 将已有会话转换成评测用例，使用 evalId 指定用例 ID；成功返回 JSON null
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [列出评测用例](/docs/productions/api-reference/preview/zh/agent-api-server/list-eval-cases): 返回按 ID 排序的用例 ID 数组；此接口当前仅提供路径中的下划线写法
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [获取评测用例](/docs/productions/api-reference/preview/zh/agent-api-server/get-eval-case): 返回指定评测用例；评测集或用例不存在时返回 404
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [更新评测用例](/docs/productions/api-reference/preview/zh/agent-api-server/update-eval-case): 替换已有用例；请求体的 evalId 不得与路径用例 ID 冲突；成功返回 JSON null
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [删除评测用例](/docs/productions/api-reference/preview/zh/agent-api-server/delete-eval-case): 从评测集中删除用例，成功返回 JSON null
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [运行评测](/docs/productions/api-reference/preview/zh/agent-api-server/run-evaluation): 优先按 evalCaseIds 选择用例；省略或为空时回退到 evalIds，两者均未选择时评测全部用例。evalMetrics 必填，响应包含逐用例状态和指标结果
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [列出评测结果](/docs/productions/api-reference/preview/zh/agent-api-server/list-eval-results): 返回当前应用保存的评测结果 ID
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [获取评测结果](/docs/productions/api-reference/preview/zh/agent-api-server/get-eval-result): 读取已保存的评测结果；结果不存在时返回 404
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [列出评测指标](/docs/productions/api-reference/preview/zh/agent-api-server/list-eval-metrics): 返回可用指标与评测标准信息，需要安装评测依赖
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [获取事件追踪](/docs/productions/api-reference/preview/zh/agent-api-server/get-event-trace): 返回事件追踪的属性对象；当前服务没有该追踪时返回 404
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [获取会话追踪](/docs/productions/api-reference/preview/zh/agent-api-server/get-session-trace): 返回会话的追踪 span 数组，无追踪时返回空数组；起止时间单位为纳秒
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [获取智能体图](/docs/productions/api-reference/preview/zh/agent-api-server/get-agent-graph): 返回包含 dotSrc 的对象；dark_mode 默认 false。无法构建图时返回空对象
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [获取事件关联图](/docs/productions/api-reference/preview/zh/agent-api-server/get-event-graph): 返回突出显示事件关联节点的 DOT 图；找不到事件或图时返回空对象
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [按路径创建会话](/docs/productions/api-reference/preview/zh/agent-api-server/create-session-with-id): 已废弃；使用创建会话接口并在请求体提供 sessionId。此接口的请求体直接表示初始状态
+- [创建评测集兼容接口](/docs/productions/api-reference/preview/zh/agent-api-server/create-eval-set-legacy): 使用路径 ID 创建空评测集，成功返回 JSON null
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [列出评测集兼容接口](/docs/productions/api-reference/preview/zh/agent-api-server/list-eval-sets-legacy): 直接返回评测集 ID 数组
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [运行评测兼容接口](/docs/productions/api-reference/preview/zh/agent-api-server/run-evaluation-legacy): 直接返回逐用例评测结果数组
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [列出评测结果兼容接口](/docs/productions/api-reference/preview/zh/agent-api-server/list-eval-results-legacy): 直接返回评测结果 ID 数组
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [获取评测结果兼容接口](/docs/productions/api-reference/preview/zh/agent-api-server/get-eval-result-legacy): 读取评测结果，使用旧版结果模型
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [添加评测用例兼容接口](/docs/productions/api-reference/preview/zh/agent-api-server/add-session-to-eval-set-legacy): 与从会话添加评测用例的连字符路径行为一致
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [获取评测用例兼容接口](/docs/productions/api-reference/preview/zh/agent-api-server/get-eval-case-legacy): 与获取评测用例的连字符路径行为一致
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [更新评测用例兼容接口](/docs/productions/api-reference/preview/zh/agent-api-server/update-eval-case-legacy): 与更新评测用例的连字符路径行为一致
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [删除评测用例兼容接口](/docs/productions/api-reference/preview/zh/agent-api-server/delete-eval-case-legacy): 与删除评测用例的连字符路径行为一致
+
+仅在启用开发界面的服务中可用，例如 `veadk web` 或 `adk api_server --with_ui`；默认 `adk api_server` 不提供此接口
+- [Harness Runtime 概述](/docs/productions/api-reference/preview/zh/harness-runtime/overview)
+- [内置工具](/docs/productions/api-reference/preview/zh/harness-runtime/tools)
+- [调用 Harness](/docs/productions/api-reference/preview/zh/harness-runtime/invoke): 仅用于 KeyAuth 部署，等待调用完成后返回 JSON；共享 OAuth 部署不提供此接口。覆盖只对本次请求生效，未提供的字段继承部署配置，不支持 `harness_merge` 或 `harness_enhance`
+
+`tools` 与 `skills` 追加到已有配置；`mcp_servers` 按整个列表替换，空数组清空本次 MCP。运行失败仍可能返回 HTTP 200，应检查响应 `error`；成功时 `error` 为 null。仅覆盖 MCP 时 `overwrite` 可能为 false
+- [兼容调用](/docs/productions/api-reference/preview/zh/harness-runtime/invoke-compatible): 以 SSE 返回结果。优先将 JSON 对象中的 prompt 作为消息；其他 JSON 值转换成文本，非 JSON 请求按原始文本处理。用户与会话由请求头指定，缺省 user_id 为 agentkit_user，缺省 session_id 为空字符串；建议始终明确提供二者
+
+自动检查并创建会话；应用名称来自服务加载的智能体，无需在请求体提供。支持 `harness.mcp_servers` 作为本次 MCP 覆盖，不应用其他 Harness 覆盖。流开始后的失败通过 error 事件返回
+- [运行智能体](/docs/productions/api-reference/preview/zh/harness-runtime/run): 等待调用完成后返回全部事件的 JSON 数组。应先在 harness_agent 应用下创建会话；此接口不提供普通 Harness 覆盖，可使用 harness.mcp_servers 更换本次请求的远程 MCP 服务。streaming 不改变本接口的 JSON 响应格式
+- [流式运行 Harness](/docs/productions/api-reference/preview/zh/harness-runtime/run-sse): 未提供普通 Harness 覆盖时，通过 SSE 实时返回智能体事件。`streaming` 默认 false，设为 true 时请求模型增量输出；需先创建 harness_agent 下的会话。仅覆盖 `harness.mcp_servers` 时保持原有流式行为
+
+KeyAuth 部署支持普通 `harness` 覆盖，此时服务等待调用完成后返回一个 SSE 事件，不提供逐片段输出，`streaming` 不改变该行为。普通覆盖仅提取 `new_message.parts` 中的文本，`state_delta` 与 `invocation_id` 不应用于此路径
+
+共享 OAuth 部署仅支持 MCP 覆盖，不提供普通模型、工具或提示词覆盖。SSE 中的失败可能以 `data: {"error":"..."}` 返回，HTTP 200 不代表整个调用成功。使用 `curl -N` 观察实时输出
+- [定时任务概览](/docs/productions/api-reference/preview/zh/harness-runtime/cronjobs/overview)
+- [读取调度状态](/docs/productions/api-reference/preview/zh/harness-runtime/cronjobs/status): 查看处理本次请求的副本是否在调度、当前运行数及最近扫描结果
+- [创建定时任务](/docs/productions/api-reference/preview/zh/harness-runtime/cronjobs/create): 创建周期或一次性任务并返回任务定义与状态
+- [列出定时任务](/docs/productions/api-reference/preview/zh/harness-runtime/cronjobs/list): 按游标分页读取任务定义与当前状态
+- [读取定时任务](/docs/productions/api-reference/preview/zh/harness-runtime/cronjobs/get): 读取指定任务的定义、当前执行和最近完成的执行摘要
+- [暂停定时任务](/docs/productions/api-reference/preview/zh/harness-runtime/cronjobs/pause): 停止后续触发并取消排队中的执行，正在运行的执行继续进行
+- [恢复定时任务](/docs/productions/api-reference/preview/zh/harness-runtime/cronjobs/resume): 恢复已暂停任务，从当前时间重新计算下次触发时间
+- [列出执行历史](/docs/productions/api-reference/preview/zh/harness-runtime/cronjobs/runs): 按计划触发时间从新到旧分页读取已保存的执行记录
+- [读取执行结果](/docs/productions/api-reference/preview/zh/harness-runtime/cronjobs/result): 读取指定执行的当前状态或已完成结果
+- [取消一次执行](/docs/productions/api-reference/preview/zh/harness-runtime/cronjobs/cancel): 取消排队中的执行，或请求取消正在运行的执行
+- [健康检查](/docs/productions/api-reference/preview/zh/harness-runtime/health): 检查服务是否可响应，成功返回 status 为 ok
+- [获取服务版本](/docs/productions/api-reference/preview/zh/harness-runtime/version): 返回 Google ADK 版本、运行语言及语言版本
+- [列出应用](/docs/productions/api-reference/preview/zh/harness-runtime/list-apps): 默认返回应用名称数组；detailed=true 时返回 apps 对象及应用详细信息
+- [获取应用信息](/docs/productions/api-reference/preview/zh/harness-runtime/get-app-info): 实验性接口，返回应用与根智能体信息；根智能体不是 LlmAgent 时返回 400
+- [创建会话](/docs/productions/api-reference/preview/zh/harness-runtime/create-session): 请求体可省略；未提供 sessionId 时生成随机会话 ID，可设置初始状态和事件
+- [列出会话](/docs/productions/api-reference/preview/zh/harness-runtime/list-sessions): 返回指定应用与用户的会话，过滤评测运行生成的会话
+- [获取会话](/docs/productions/api-reference/preview/zh/harness-runtime/get-session): 返回会话状态与事件；会话不存在时返回 404
+- [更新会话状态](/docs/productions/api-reference/preview/zh/harness-runtime/update-session): 以 stateDelta 更新会话状态并保存状态更新事件，不运行智能体
+- [删除会话](/docs/productions/api-reference/preview/zh/harness-runtime/delete-session): 删除指定应用和用户的会话，成功返回 JSON null
+- [保存制品](/docs/productions/api-reference/preview/zh/harness-runtime/save-artifact): 以 Part 保存制品的新版本，返回版本号、URI 和元数据
+- [列出制品](/docs/productions/api-reference/preview/zh/harness-runtime/list-artifacts): 返回当前会话中的制品名称数组
+- [读取最新制品](/docs/productions/api-reference/preview/zh/harness-runtime/get-artifact): 省略 version 时返回最新版本的 Part，提供 version 查询参数时返回指定版本；制品或版本不存在时返回 404
+- [列出制品版本](/docs/productions/api-reference/preview/zh/harness-runtime/list-artifact-versions): 返回制品的版本号数组
+- [读取指定制品版本](/docs/productions/api-reference/preview/zh/harness-runtime/get-artifact-version): 按版本号读取制品内容；不存在时返回 404
+- [列出制品版本元数据](/docs/productions/api-reference/preview/zh/harness-runtime/list-artifact-metadata): 返回所有版本的元数据，createTime 使用 Unix 时间戳，单位为秒
+- [获取制品版本元数据](/docs/productions/api-reference/preview/zh/harness-runtime/get-artifact-metadata): 返回指定版本的 URI、创建时间、MIME 类型与自定义元数据
+- [删除制品](/docs/productions/api-reference/preview/zh/harness-runtime/delete-artifact): 删除指定制品及其版本，成功返回 JSON null
+- [将会话写入记忆](/docs/productions/api-reference/preview/zh/harness-runtime/update-memory): 将 sessionId 对应会话交给配置的记忆服务处理；成功返回 JSON null
+- [创建评测集](/docs/productions/api-reference/preview/zh/harness-runtime/create-eval-set): 使用 evalSet.eval_set_id 创建空评测集；本接口不会导入请求中的 eval_cases，添加用例需调用相应接口
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [列出评测集](/docs/productions/api-reference/preview/zh/harness-runtime/list-eval-sets): 返回 evalSetIds 数组；应用没有评测集时数组为空
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [从会话添加评测用例](/docs/productions/api-reference/preview/zh/harness-runtime/add-session-to-eval-set): 将已有会话转换成评测用例，使用 evalId 指定用例 ID；成功返回 JSON null
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [列出评测用例](/docs/productions/api-reference/preview/zh/harness-runtime/list-eval-cases): 返回按 ID 排序的用例 ID 数组；此接口当前仅提供路径中的下划线写法
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [获取评测用例](/docs/productions/api-reference/preview/zh/harness-runtime/get-eval-case): 返回指定评测用例；评测集或用例不存在时返回 404
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [更新评测用例](/docs/productions/api-reference/preview/zh/harness-runtime/update-eval-case): 替换已有用例；请求体的 evalId 不得与路径用例 ID 冲突；成功返回 JSON null
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [删除评测用例](/docs/productions/api-reference/preview/zh/harness-runtime/delete-eval-case): 从评测集中删除用例，成功返回 JSON null
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [运行评测](/docs/productions/api-reference/preview/zh/harness-runtime/run-evaluation): 优先按 evalCaseIds 选择用例；省略或为空时回退到 evalIds，两者均未选择时评测全部用例。evalMetrics 必填，响应包含逐用例状态和指标结果
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [列出评测结果](/docs/productions/api-reference/preview/zh/harness-runtime/list-eval-results): 返回当前应用保存的评测结果 ID
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [获取评测结果](/docs/productions/api-reference/preview/zh/harness-runtime/get-eval-result): 读取已保存的评测结果；结果不存在时返回 404
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [列出评测指标](/docs/productions/api-reference/preview/zh/harness-runtime/list-eval-metrics): 返回可用指标与评测标准信息，需要安装评测依赖
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [获取事件追踪](/docs/productions/api-reference/preview/zh/harness-runtime/get-event-trace): 返回事件追踪的属性对象；当前服务没有该追踪时返回 404
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [获取会话追踪](/docs/productions/api-reference/preview/zh/harness-runtime/get-session-trace): 返回会话的追踪 span 数组，无追踪时返回空数组；起止时间单位为纳秒
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [获取智能体图](/docs/productions/api-reference/preview/zh/harness-runtime/get-agent-graph): 返回包含 dotSrc 的对象；dark_mode 默认 false。无法构建图时返回空对象
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [获取事件关联图](/docs/productions/api-reference/preview/zh/harness-runtime/get-event-graph): 返回突出显示事件关联节点的 DOT 图；找不到事件或图时返回空对象
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [按路径创建会话](/docs/productions/api-reference/preview/zh/harness-runtime/create-session-with-id): 已废弃；使用创建会话接口并在请求体提供 sessionId。此接口的请求体直接表示初始状态
+- [创建评测集兼容接口](/docs/productions/api-reference/preview/zh/harness-runtime/create-eval-set-legacy): 使用路径 ID 创建空评测集，成功返回 JSON null
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [列出评测集兼容接口](/docs/productions/api-reference/preview/zh/harness-runtime/list-eval-sets-legacy): 直接返回评测集 ID 数组
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [运行评测兼容接口](/docs/productions/api-reference/preview/zh/harness-runtime/run-evaluation-legacy): 直接返回逐用例评测结果数组
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [列出评测结果兼容接口](/docs/productions/api-reference/preview/zh/harness-runtime/list-eval-results-legacy): 直接返回评测结果 ID 数组
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [获取评测结果兼容接口](/docs/productions/api-reference/preview/zh/harness-runtime/get-eval-result-legacy): 读取评测结果，使用旧版结果模型
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [添加评测用例兼容接口](/docs/productions/api-reference/preview/zh/harness-runtime/add-session-to-eval-set-legacy): 与从会话添加评测用例的连字符路径行为一致
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [获取评测用例兼容接口](/docs/productions/api-reference/preview/zh/harness-runtime/get-eval-case-legacy): 与获取评测用例的连字符路径行为一致
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [更新评测用例兼容接口](/docs/productions/api-reference/preview/zh/harness-runtime/update-eval-case-legacy): 与更新评测用例的连字符路径行为一致
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [删除评测用例兼容接口](/docs/productions/api-reference/preview/zh/harness-runtime/delete-eval-case-legacy): 与删除评测用例的连字符路径行为一致
+
+此接口由所核验的 SDK/ADK 版本提供，仅用于受信任的开发和调试。路径随安装的 ADK 版本变化，不应作为公共业务入口
+- [Agent Loop Runtime 概述](/docs/productions/api-reference/preview/zh/agent-loop-runtime/overview)
+- [查询会话列表](/docs/productions/api-reference/preview/zh/agent-loop-runtime/list-sessions): 查询指定用户在 `harness_agent` 应用下的全部会话列表及运行状态。无会话时返回 HTTP 200 与空数组 `[]`。
+- [创建绑定会话](/docs/productions/api-reference/preview/zh/agent-loop-runtime/create-session): 创建新会话并在请求体顶层绑定控制面 `agentId`（以及可选的 Cloud `environmentId`、`agentVersion` 与火山方舟 `fileIds`）。创建会话仅拉取并缓存配置快照，不会触发模型推理。
+- [按指定 ID 创建绑定会话](/docs/productions/api-reference/preview/zh/agent-loop-runtime/create-session-with-id): 使用业务系统的稳定主键作为路径 `sessionId` 创建绑定会话；请求体中除顶层绑定字段外的其他自定义键将直接作为初始 `state` 业务字段保存。指定 ID 已存在时返回 HTTP 409。
+- [查询会话详情](/docs/productions/api-reference/preview/zh/agent-loop-runtime/get-session): 读取指定会话的状态（`status`）、固定绑定信息（`state.agentId` / `state.agentVersion`）以及完整历史事件列表，用于页面重开恢复聊天记录或网络断流后核实本轮是否已落盘。
+- [更新会话业务状态](/docs/productions/api-reference/preview/zh/agent-loop-runtime/update-session): 在不触发模型推理的前提下，向会话 `state` 合并写入业务自定义状态键值（不可修改服务端维护的绑定字段）。
+- [删除会话](/docs/productions/api-reference/preview/zh/agent-loop-runtime/delete-session): 永久删除指定会话及其存储的对话历史；删除后再次查询将返回 HTTP 404。
+- [流式运行对话](/docs/productions/api-reference/preview/zh/agent-loop-runtime/run-sse): Direct 模式的标准对话入口：在已创建的会话中流式运行智能体推理与工具循环，通过 `text/event-stream` 实时返回增量片段、工具调用事件与完整回复；同时支持 `refreshSnapshot` 快照升级、单轮 `harness` 动态覆盖与终态 `callbackUrl` Webhook 回调。
+- [排队追加对话消息](/docs/productions/api-reference/preview/zh/agent-loop-runtime/followup): 在目标会话的 `/run_sse` 仍在执行期间，不打断当前推理与工具调用，向实例内存队列追加一条消息（上限 5 条未消费输入，超出返回 HTTP 429）。当前轮结束后沿原 `/run_sse` 连接自动续跑。仅接受小驼峰字段。
+- [中途调整对话指令](/docs/productions/api-reference/preview/zh/agent-loop-runtime/steer): 立即取消当前模型生成与在途工具等待，自动为未完成工具调用补写 `<interrupt>` 响应以闭合历史，并在不断开原 `/run_sse` 连接的前提下立即按新指令续跑。请求体中 `newMessage` 与 `queuedRequestId` 必须且只能二选一。
+- [安全终止对话执行](/docs/productions/api-reference/preview/zh/agent-loop-runtime/abort): 停止目标会话的模型推理与工具派发，取消队列中所有未消费的 `followup`，为未落盘结果的工具调用补写 `<interrupt>` 修复会话历史，随后释放会话锁并关闭原 `/run_sse` 连接（不删除会话本身）。
+- [查询运行与消息队列状态](/docs/productions/api-reference/preview/zh/agent-loop-runtime/queue-status): 通过 `POST`（不支持 `GET`）查询目标会话在当前实例上的控制能力、`activeRun`、`lastRun`、历史修复清理进度以及待消费消息队列。注意：`pendingInputs` 为空不代表运行已结束，应以 `activeRun` 为 `null` 作为运行结束并释放会话锁的判据。
+- [上传会话沙箱文件](/docs/productions/api-reference/preview/zh/agent-loop-runtime/upload-file): 以 `multipart/form-data` 将单个本地文件（内容 ≤ 8 MiB，总请求体 ≤ 9 MiB）原子写入会话绑定的云沙箱目录。采用不覆盖保护策略：目标路径已存在同名文件时返回 HTTP 409。
+- [列出会话沙箱文件](/docs/productions/api-reference/preview/zh/agent-loop-runtime/list-files): 查询会话绑定的云沙箱目录条目，单次最多返回 1000 个文件或子目录。
+- [下载会话沙箱文件](/docs/productions/api-reference/preview/zh/agent-loop-runtime/download-file): 从会话绑定的云沙箱流式下载指定文件（`application/octet-stream`，不受上传接口的 8 MiB 限制；支持单段 `Range` 请求头返回 HTTP 206 部分字节）。
+- [托管会话接口概述](/docs/productions/api-reference/preview/zh/managed-sessions/overview)
+- [创建托管会话](/docs/productions/api-reference/preview/zh/managed-sessions/create-session): 创建托管会话并冻结所选智能体版本快照。使用 `agentkit_runtime` 工作池时必须在请求头提供 `x-ark-key-name`。
+- [查询托管会话列表](/docs/productions/api-reference/preview/zh/managed-sessions/list-sessions): 按筛选条件分页查询托管会话列表，默认排除已归档会话并按创建时间倒序排列。
+- [查询托管会话详情](/docs/productions/api-reference/preview/zh/managed-sessions/get-session): 根据会话 ID 查询托管会话的当前状态、统计信息与冻结智能体快照（支持查询已归档会话）。
+- [更新托管会话](/docs/productions/api-reference/preview/zh/managed-sessions/update-session): 修改未归档会话的标题、业务元数据或会话级工具与 MCP 列表。建议在 `status` 为 `idle` 时执行；模型、系统提示词与固定版本号不可更改。
+- [归档托管会话](/docs/productions/api-reference/preview/zh/managed-sessions/archive-session): 停止该会话下所有排队、已认领与运行中的 Work，写入首次 `archived_at` 时间戳并保留历史事件供审计只读查询（归档后不可恢复为活跃状态）。
+- [删除托管会话](/docs/productions/api-reference/preview/zh/managed-sessions/delete-session): 终止所有在途 Work 并永久删除该托管会话记录（不会删除账号下共享的智能体、环境或 Runtime）。
+- [查询会话资源](/docs/productions/api-reference/preview/zh/managed-sessions/list-resources): 查询创建会话时声明并冻结的资源绑定列表（例如已展开的 OpenViking 长期记忆上下文快照，不包含明文密钥）。
+- [发送会话事件](/docs/productions/api-reference/preview/zh/managed-sessions/send-events): 向托管会话追加一条或多条用户消息（`user.message`）或工具结果事件，并在同一数据库事务内调度后台执行 Work。
+- [查询事件历史](/docs/productions/api-reference/preview/zh/managed-sessions/list-events): 按单调递增 `sequence` 分页查询托管会话已持久化的事件历史。
+- [订阅事件流](/docs/productions/api-reference/preview/zh/managed-sessions/stream-events): 通过 `text/event-stream` 回放指定序号之后的持久化事件并持续订阅新事件。空闲期间每 15 秒发送一次注释心跳，等待满 5 分钟主动关闭连接（不改变会话状态，客户端应按最后收到的持久化 `id` 自动重连，并以 `session.status_idle` 判断本轮结束）。
+- [概述](/docs/productions/best-practices/preview/zh/index)
+- [创建与流式调用智能体](/docs/productions/best-practices/preview/zh/direct-mode/quickstart-and-run-sse)
+- [运行期排队、改向与终止控制](/docs/productions/best-practices/preview/zh/direct-mode/run-control-and-webhooks)
+- [云沙箱执行与会话文件传输](/docs/productions/best-practices/preview/zh/direct-mode/sandbox-and-files)
+- [技能、MCP 与动态配置更新](/docs/productions/best-practices/preview/zh/direct-mode/skills-mcp-and-config)
+- [托管会话队列与事件流续读](/docs/productions/best-practices/preview/zh/queue-selfhosted/quickstart-and-sessions)
+- [部署客户侧 Dispatcher 与执行环境](/docs/productions/best-practices/preview/zh/queue-selfhosted/dispatcher-deployments)
+- [独享网关多智能体编排与渠道接入](/docs/productions/best-practices/preview/zh/direct-mpa/architecture-and-deployment)
+- [Queue Cloud 平台托管队列模式](/docs/productions/best-practices/preview/zh/advanced/queue-cloud-mode)
+- [Cloud Deployment 固定版本自动化运行](/docs/productions/best-practices/preview/zh/advanced/scheduled-deployments)
+- [会话持久化、并发调优与权限策略](/docs/productions/best-practices/preview/zh/advanced/production-operations)
+- [Overview](/docs/productions/veadk/preview/en/index)
+- [Changelog](/docs/productions/veadk/preview/en/changelog)
+- [Installation](/docs/productions/veadk/preview/en/get-started/installation)
+- [Quickstart](/docs/productions/veadk/preview/en/get-started/quickstart)
+- [Model](/docs/productions/veadk/preview/en/components/agent/model)
+- [Runtime](/docs/productions/veadk/preview/en/components/agent/runtime)
+- [Multi-agent collaboration](/docs/productions/veadk/preview/en/components/agent/multi-agent)
+- [Workflow orchestration](/docs/productions/veadk/preview/en/components/agent/workflow)
+- [System prompts](/docs/productions/veadk/preview/en/components/agent/system-prompt)
+- [Prompt management](/docs/productions/veadk/preview/en/components/agent/prompt-management)
+- [Structured output](/docs/productions/veadk/preview/en/components/agent/structured-output)
+- [Skills](/docs/productions/veadk/preview/en/components/agent/skills)
+- [Remote sandbox agent](/docs/productions/veadk/preview/en/components/agent/remote-sandbox-agent)
+- [Execution engine](/docs/productions/veadk/preview/en/components/execution-engine/index)
+- [Overview](/docs/productions/veadk/preview/en/components/tools/index)
+- [Custom tools](/docs/productions/veadk/preview/en/components/tools/custom-function)
+- [Web search](/docs/productions/veadk/preview/en/components/tools/web-search)
+- [Volcengine search](/docs/productions/veadk/preview/en/components/tools/vesearch)
+- [Link reading](/docs/productions/veadk/preview/en/components/tools/link-reader)
+- [Web fetch](/docs/productions/veadk/preview/en/components/tools/web-fetch)
+- [Image generation](/docs/productions/veadk/preview/en/components/tools/image-generate)
+- [Image editing](/docs/productions/veadk/preview/en/components/tools/image-edit)
+- [Video generation](/docs/productions/veadk/preview/en/components/tools/video-generate)
+- [Text-to-speech](/docs/productions/veadk/preview/en/components/tools/text-to-speech)
+- [Speech to text](/docs/productions/veadk/preview/en/components/tools/speech-to-text)
+- [HTTP request](/docs/productions/veadk/preview/en/components/tools/http-request)
+- [Document parsing](/docs/productions/veadk/preview/en/components/tools/document-parse)
+- [Document generation](/docs/productions/veadk/preview/en/components/tools/doc-generate)
+- [Mindmap generation](/docs/productions/veadk/preview/en/components/tools/mindmap-generate)
+- [QR code generation](/docs/productions/veadk/preview/en/components/tools/qrcode-generate)
+- [Image transform](/docs/productions/veadk/preview/en/components/tools/image-transform)
+- [Image understanding](/docs/productions/veadk/preview/en/components/tools/image-understand)
+- [OCR](/docs/productions/veadk/preview/en/components/tools/ocr)
+- [Calculator](/docs/productions/veadk/preview/en/components/tools/calculator)
+- [Date and time](/docs/productions/veadk/preview/en/components/tools/datetime)
+- [Bash Toolset](/docs/productions/veadk/preview/en/components/tools/bash-toolset)
+- [Code sandboxes](/docs/productions/veadk/preview/en/components/tools/code-sandbox)
+- [Remote skills proxy](/docs/productions/veadk/preview/en/components/tools/remote-skills)
+- [Skill tasks](/docs/productions/veadk/preview/en/components/tools/skill-tasks)
+- [Dynamic agent delegation](/docs/productions/veadk/preview/en/components/tools/dynamic-agent)
+- [Cloud-phone operation](/docs/productions/veadk/preview/en/components/tools/mobile-run)
+- [Computer use](/docs/productions/veadk/preview/en/components/tools/computer-use)
+- [MCP Router](/docs/productions/veadk/preview/en/components/tools/mcp-router)
+- [Feishu / Lark MCP](/docs/productions/veadk/preview/en/components/tools/lark)
+- [LAS data lake](/docs/productions/veadk/preview/en/components/tools/las)
+- [Video-on-Demand MCP](/docs/productions/veadk/preview/en/components/tools/vod)
+- [Supabase toolset](/docs/productions/veadk/preview/en/components/tools/supabase)
+- [Trusted MCP toolset](/docs/productions/veadk/preview/en/components/tools/trusted-mcp)
+- [Custom MCP Server](/docs/productions/veadk/preview/en/components/tools/custom-mcp)
+- [Knowledge base retrieval](/docs/productions/veadk/preview/en/components/tools/load-knowledgebase)
+- [Long-term memory retrieval](/docs/productions/veadk/preview/en/components/tools/load-memory)
+- [Overview](/docs/productions/veadk/preview/en/components/session/index)
+- [Use in-memory storage](/docs/productions/veadk/preview/en/components/session/local)
+- [Use SQLite storage](/docs/productions/veadk/preview/en/components/session/sqlite)
+- [Use MySQL storage](/docs/productions/veadk/preview/en/components/session/mysql)
+- [Use PostgreSQL storage](/docs/productions/veadk/preview/en/components/session/postgresql)
+- [Long-term memory](/docs/productions/veadk/preview/en/components/memory/index)
+- [Use in-memory storage](/docs/productions/veadk/preview/en/components/memory/local)
+- [Use VikingDB storage](/docs/productions/veadk/preview/en/components/memory/vikingdb)
+- [Use Mem0 storage](/docs/productions/veadk/preview/en/components/memory/mem0)
+- [Use OpenSearch storage](/docs/productions/veadk/preview/en/components/memory/opensearch)
+- [Use Redis storage](/docs/productions/veadk/preview/en/components/memory/redis)
+- [Use OpenViking storage](/docs/productions/veadk/preview/en/components/memory/openviking)
+- [TOS ContextBucket](/docs/productions/veadk/preview/en/components/memory/tos-context)
+- [Knowledge Base](/docs/productions/veadk/preview/en/components/knowledge/index)
+- [Use local in-memory storage](/docs/productions/veadk/preview/en/components/knowledge/local)
+- [Use OpenSearch storage](/docs/productions/veadk/preview/en/components/knowledge/opensearch)
+- [Use Redis storage](/docs/productions/veadk/preview/en/components/knowledge/redis)
+- [Use TOS Vector storage](/docs/productions/veadk/preview/en/components/knowledge/tos-vector)
+- [Use VikingDB storage](/docs/productions/veadk/preview/en/components/knowledge/viking)
+- [Use Milvus storage](/docs/productions/veadk/preview/en/components/knowledge/milvus)
+- [Use OpenViking storage](/docs/productions/veadk/preview/en/components/knowledge/openviking)
+- [Use Context Search storage](/docs/productions/veadk/preview/en/components/knowledge/context-search)
+- [Observability](/docs/productions/veadk/preview/en/components/observability/index)
+- [Application logging](/docs/productions/veadk/preview/en/components/observability/logging)
+- [APMPlus](/docs/productions/veadk/preview/en/components/observability/apmplus)
+- [Cozeloop](/docs/productions/veadk/preview/en/components/observability/cozeloop)
+- [TLS log service](/docs/productions/veadk/preview/en/components/observability/tls)
+- [In-memory exporter](/docs/productions/veadk/preview/en/components/observability/inmemory)
+- [Overview](/docs/productions/veadk/preview/en/components/extensions/index)
+- [Harness](/docs/productions/veadk/preview/en/components/extensions/harness)
+- [Feishu](/docs/productions/veadk/preview/en/components/extensions/feishu-channel)
+- [Overview](/docs/productions/veadk/preview/en/components/frontend/index)
+- [VeADK Web](/docs/productions/veadk/preview/en/components/frontend/veadk-web)
+- [AgentKit Studio](/docs/productions/veadk/preview/en/components/frontend/agentkit-studio)
+- [Overview](/docs/productions/veadk/preview/en/components/security/index)
+- [Inbound authentication](/docs/productions/veadk/preview/en/components/security/inbound)
+- [Outbound authentication](/docs/productions/veadk/preview/en/components/security/outbound)
+- [Trusted MCP](/docs/productions/veadk/preview/en/components/security/trusted-mcp)
+- [Content-safety guardrail](/docs/productions/veadk/preview/en/components/security/content-safety)
+- [Deploy to AgentKit](/docs/productions/veadk/preview/en/deploy/agentkit)
+- [Deploy MPA Agents](/docs/productions/veadk/preview/en/deploy/mpa)
+- [Harness Server Deployment](/docs/productions/veadk/preview/en/deploy/harness)
+- [Overview](/docs/productions/veadk-java/preview/en/index)
+- [Changelog](/docs/productions/veadk-java/preview/en/changelog)
+- [Installation](/docs/productions/veadk-java/preview/en/get-started/installation)
+- [Quickstart](/docs/productions/veadk-java/preview/en/get-started/quickstart)
+- [Models and Agents](/docs/productions/veadk-java/preview/en/components/agent/model)
+- [Runner and Execution](/docs/productions/veadk-java/preview/en/components/agent/runtime)
+- [Tools](/docs/productions/veadk-java/preview/en/components/tools/index)
+- [Short-Term Sessions](/docs/productions/veadk-java/preview/en/components/session/index)
+- [Long-Term Memory](/docs/productions/veadk-java/preview/en/components/memory/index)
+- [Knowledge Base](/docs/productions/veadk-java/preview/en/components/knowledge/index)
+- [Observability](/docs/productions/veadk-java/preview/en/components/observability/index)
+- [Deploy to AgentKit](/docs/productions/veadk-java/preview/en/deploy/agentkit)
+- [Overview](/docs/productions/veadk-go/preview/en/index)
+- [Changelog](/docs/productions/veadk-go/preview/en/changelog)
+- [Installation](/docs/productions/veadk-go/preview/en/get-started/installation)
+- [Quickstart](/docs/productions/veadk-go/preview/en/get-started/quickstart)
+- [Models and Agents](/docs/productions/veadk-go/preview/en/components/agent/model)
+- [Runner and Execution](/docs/productions/veadk-go/preview/en/components/agent/runtime)
+- [Workflow Orchestration](/docs/productions/veadk-go/preview/en/components/agent/workflow)
+- [Tools](/docs/productions/veadk-go/preview/en/components/tools/index)
+- [Short-Term Sessions](/docs/productions/veadk-go/preview/en/components/session/index)
+- [Long-Term Memory](/docs/productions/veadk-go/preview/en/components/memory/index)
+- [Knowledge Base](/docs/productions/veadk-go/preview/en/components/knowledge/index)
+- [Observability](/docs/productions/veadk-go/preview/en/components/observability/index)
+- [Deploy to AgentKit](/docs/productions/veadk-go/preview/en/deploy/agentkit)
+- [Overview](/docs/productions/agentkit-cli/preview/en/index)
+- [Changelog](/docs/productions/agentkit-cli/preview/en/changelog)
+- [Quickstart](/docs/productions/agentkit-cli/preview/en/quickstart)
+- [agentkit.yaml](/docs/productions/agentkit-cli/preview/en/agentkit-yaml)
+- [Check for updates](/docs/productions/agentkit-cli/preview/en/commands/upgrade)
+- [View the command tree](/docs/productions/agentkit-cli/preview/en/commands/tree)
+- [Manage bundled skills](/docs/productions/agentkit-cli/preview/en/commands/onboard)
+- [Overview](/docs/productions/agentkit-cli/preview/en/commands)
+- [Initialize a project](/docs/productions/agentkit-cli/preview/en/commands/init)
+- [Config](/docs/productions/agentkit-cli/preview/en/commands/config)
+- [Build](/docs/productions/agentkit-cli/preview/en/commands/build)
+- [Deploy](/docs/productions/agentkit-cli/preview/en/commands/deploy)
+- [Launch](/docs/productions/agentkit-cli/preview/en/commands/launch)
+- [Status](/docs/productions/agentkit-cli/preview/en/commands/status)
+- [Release](/docs/productions/agentkit-cli/preview/en/commands/release)
+- [Destroy a runtime](/docs/productions/agentkit-cli/preview/en/commands/destroy)
+- [Shared chat](/docs/productions/agentkit-cli/preview/en/commands/chat)
+- [Invoke a runtime](/docs/productions/agentkit-cli/preview/en/commands/invoke)
+- [Migrate an existing agent](/docs/productions/agentkit-cli/preview/en/commands/migrate)
+- [Evaluation connections and workspaces](/docs/productions/agentkit-cli/preview/en/commands/eval/workspace)
+- [Evaluation datasets](/docs/productions/agentkit-cli/preview/en/commands/eval/dataset)
+- [Evaluators and releases](/docs/productions/agentkit-cli/preview/en/commands/eval/evaluator)
+- [Evaluation targets](/docs/productions/agentkit-cli/preview/en/commands/eval/target)
+- [Experiments, runs and reports](/docs/productions/agentkit-cli/preview/en/commands/eval/experiment)
+- [View evaluation backend (legacy)](/docs/productions/agentkit-cli/preview/en/commands/eval-legacy/backend)
+- [Manage datasets (legacy)](/docs/productions/agentkit-cli/preview/en/commands/eval-legacy/dataset)
+- [Manage evaluators (legacy)](/docs/productions/agentkit-cli/preview/en/commands/eval-legacy/evaluator)
+- [Manage evaluation targets (legacy)](/docs/productions/agentkit-cli/preview/en/commands/eval-legacy/target)
+- [Run an experiment (legacy)](/docs/productions/agentkit-cli/preview/en/commands/eval-legacy/run)
+- [View experiments and results (legacy)](/docs/productions/agentkit-cli/preview/en/commands/eval-legacy/experiment)
+- [Manage runtimes](/docs/productions/agentkit-cli/preview/en/commands/runtime)
+- [Manage knowledge bases](/docs/productions/agentkit-cli/preview/en/commands/knowledge)
+- [Manage memory collections](/docs/productions/agentkit-cli/preview/en/commands/memory)
+- [Manage Model Gateway](/docs/productions/agentkit-cli/preview/en/commands/model-gateway)
+- [Manage MCP services](/docs/productions/agentkit-cli/preview/en/commands/mcp)
+- [Use sandboxes](/docs/productions/agentkit-cli/preview/en/commands/sandbox)
+- [Manage a project environment](/docs/productions/agentkit-cli/preview/en/commands/env)
+- [Manage platform and local skills](/docs/productions/agentkit-cli/preview/en/commands/skill)
+- [Harness](/docs/productions/agentkit-cli/preview/en/commands/harness)
+- [Authentication & login](/docs/productions/agentkit-cli/preview/en/commands/auth)
+- [View the docs](/docs/productions/agentkit-cli/preview/en/commands/docs)
+- [Manage users](/docs/productions/agentkit-cli/preview/en/commands/user)
+- [Manage departments](/docs/productions/agentkit-cli/preview/en/commands/department)
+- [Manage groups](/docs/productions/agentkit-cli/preview/en/commands/group)
+- [Harness scheduled tasks](/docs/productions/agentkit-cli/preview/en/commands/harness-cronjob)
+- [Connect a computer to Studio](/docs/productions/agentkit-cli/preview/en/commands/local)
+- [Load-test a runtime or Harness](/docs/productions/agentkit-cli/preview/en/commands/loadtest)
+- [Harness Infra resources and configuration](/docs/productions/agentkit-cli/preview/en/commands/harness-infra)
+- [Environments, images and Devboxes](/docs/productions/agentkit-cli/preview/en/commands/harness-infra-devbox)
+- [Sessions and events](/docs/productions/agentkit-cli/preview/en/commands/harness-infra-sessions)
+- [Build a product CLI](/docs/productions/agentkit-cli/preview/en/commands/cli)
+- [Configure OAuth identity providers](/docs/productions/agentkit-cli/preview/en/commands/identity-provider)
+- [Manage environment resources](/docs/productions/agentkit-cli/preview/en/commands/environment-resource)
+- [Run an evaluation and export its report](/docs/productions/agentkit-cli/preview/en/workflows/evaluation)
+- [High-code agents](/docs/productions/agentkit-cli/preview/en/workflows/high-code)
+- [Using Harness](/docs/productions/agentkit-cli/preview/en/workflows/harness)
+- [Deploy a frontend with SSO login](/docs/productions/agentkit-cli/preview/en/workflows/frontend-sso)
+- [Deploy as a Feishu bot](/docs/productions/agentkit-cli/preview/en/workflows/feishu)
+- [Develop apps in a Codex sandbox](/docs/productions/agentkit-cli/preview/en/workflows/codex-sandbox)
+- [AgentKit Studio overview](/docs/productions/agentkit-studio/preview/en/index)
+- [Install and deploy Studio](/docs/productions/agentkit-studio/preview/en/installation)
+- [Create and debug an agent](/docs/productions/agentkit-studio/preview/en/first-agent)
+- [Workspaces and plugins](/docs/productions/agentkit-studio/preview/en/workspaces-and-plugins)
+- [Evaluation and automation](/docs/productions/agentkit-studio/preview/en/evaluation-and-automation)
+- [Invocation protocols and integrations](/docs/productions/agentkit-studio/preview/en/api-access)
+- [BFF endpoints](/docs/productions/agentkit-studio/preview/en/api-references/bff)
+- [Agent and chat endpoints](/docs/productions/agentkit-studio/preview/en/api-references/agents-and-chat)
+- [Workspace and extension endpoints](/docs/productions/agentkit-studio/preview/en/api-references/workspaces-and-extensions)
+- [Evaluation and automation endpoints](/docs/productions/agentkit-studio/preview/en/api-references/evaluation-and-automation)
+- [Agent API Server overview](/docs/productions/api-reference/preview/en/agent-api-server/overview)
+- [Health check](/docs/productions/api-reference/preview/en/agent-api-server/health): Check server availability; a successful response has status set to ok
+- [Get server version](/docs/productions/api-reference/preview/en/agent-api-server/version): Return the Google ADK version, implementation language, and language version
+- [List applications](/docs/productions/api-reference/preview/en/agent-api-server/list-apps): Return application names by default; detailed=true returns an object containing app details in apps
+- [Get application information](/docs/productions/api-reference/preview/en/agent-api-server/get-app-info): Experimental endpoint returning application and root-agent information; returns 400 when the root agent is not an LlmAgent
+- [Create a session](/docs/productions/api-reference/preview/en/agent-api-server/create-session): The request body is optional; omit sessionId to generate an ID, or provide initial state and events
+- [List sessions](/docs/productions/api-reference/preview/en/agent-api-server/list-sessions): List sessions for the application and user, excluding sessions created by evaluation runs
+- [Get a session](/docs/productions/api-reference/preview/en/agent-api-server/get-session): Return session state and events; returns 404 when the session does not exist
+- [Update session state](/docs/productions/api-reference/preview/en/agent-api-server/update-session): Apply stateDelta and save a state-update event without running the agent
+- [Delete a session](/docs/productions/api-reference/preview/en/agent-api-server/delete-session): Delete the session for the application and user; success returns JSON null
+- [Run an agent](/docs/productions/api-reference/preview/en/agent-api-server/run): Run one invocation and return all events as a JSON array after completion; streaming does not change this response format
+
+Create the session first by default; `--auto_create_session` allows automatic creation. `appName` may be omitted when `ADK_DEFAULT_APP_NAME` is configured
+- [Run an agent with SSE](/docs/productions/api-reference/preview/en/agent-api-server/run-sse): Return text/event-stream, with each message formatted as data: followed by a JSON event; streaming=true requests incremental model output
+
+`streaming` defaults to false; complete events are still transported using SSE. Successful JSON events use the Event structure; errors after the stream starts are sent as `data: {"error":"..."}`. Use `curl -N` for live output; the interactive request panel may not display individual events as they arrive
+
+Create the session first by default; `--auto_create_session` allows automatic creation. `appName` may be omitted when `ADK_DEFAULT_APP_NAME` is configured
+- [Save an artifact](/docs/productions/api-reference/preview/en/agent-api-server/save-artifact): Save a new artifact version from a Part payload and return its version, URI, and metadata
+- [List artifacts](/docs/productions/api-reference/preview/en/agent-api-server/list-artifacts): Return artifact names for the session
+- [Get the latest artifact](/docs/productions/api-reference/preview/en/agent-api-server/get-artifact): Return the latest artifact as a Part when version is omitted, or the selected version when the version query parameter is supplied; a missing artifact or version returns 404
+- [List artifact versions](/docs/productions/api-reference/preview/en/agent-api-server/list-artifact-versions): Return the artifact version numbers
+- [Get an artifact version](/docs/productions/api-reference/preview/en/agent-api-server/get-artifact-version): Read artifact content by version number; returns 404 when it does not exist
+- [List artifact version metadata](/docs/productions/api-reference/preview/en/agent-api-server/list-artifact-metadata): Return metadata for all versions; createTime is a Unix timestamp in seconds
+- [Get artifact version metadata](/docs/productions/api-reference/preview/en/agent-api-server/get-artifact-metadata): Return the URI, creation time, MIME type, and custom metadata for a version
+- [Delete an artifact](/docs/productions/api-reference/preview/en/agent-api-server/delete-artifact): Delete the artifact and its versions; success returns JSON null
+- [Add a session to memory](/docs/productions/api-reference/preview/en/agent-api-server/update-memory): Add the session identified by sessionId to the configured memory service; success returns JSON null
+- [Create an evaluation set](/docs/productions/api-reference/preview/en/agent-api-server/create-eval-set): Create an empty evaluation set using evalSet.eval_set_id. This endpoint does not import eval_cases from the request; add cases through the corresponding endpoint
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [List evaluation sets](/docs/productions/api-reference/preview/en/agent-api-server/list-eval-sets): Return evalSetIds; the array is empty when the application has no evaluation sets
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [Add a session as an evaluation case](/docs/productions/api-reference/preview/en/agent-api-server/add-session-to-eval-set): Convert an existing session into a case identified by evalId; success returns JSON null
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [List evaluation cases](/docs/productions/api-reference/preview/en/agent-api-server/list-eval-cases): Return case IDs in sorted order; this endpoint currently only supports the underscore path shown here
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [Get an evaluation case](/docs/productions/api-reference/preview/en/agent-api-server/get-eval-case): Return the evaluation case; returns 404 when the set or case does not exist
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [Update an evaluation case](/docs/productions/api-reference/preview/en/agent-api-server/update-eval-case): Replace the case; evalId in the body must not conflict with the path ID; success returns JSON null
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [Delete an evaluation case](/docs/productions/api-reference/preview/en/agent-api-server/delete-eval-case): Delete the case from the evaluation set; success returns JSON null
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [Run an evaluation](/docs/productions/api-reference/preview/en/agent-api-server/run-evaluation): Select cases with evalCaseIds; omission or an empty array falls back to evalIds. All cases are evaluated when neither selects cases. evalMetrics is required; the response includes per-case status and metric results
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [List evaluation results](/docs/productions/api-reference/preview/en/agent-api-server/list-eval-results): Return saved evaluation result IDs for the application
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [Get an evaluation result](/docs/productions/api-reference/preview/en/agent-api-server/get-eval-result): Read a saved evaluation result; returns 404 when it does not exist
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [List evaluation metrics](/docs/productions/api-reference/preview/en/agent-api-server/list-eval-metrics): Return available metrics and criterion information; evaluation dependencies must be installed
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [Get an event trace](/docs/productions/api-reference/preview/en/agent-api-server/get-event-trace): Return the event trace attributes; returns 404 when the current server has no matching trace
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [Get session traces](/docs/productions/api-reference/preview/en/agent-api-server/get-session-trace): Return trace spans for the session, or an empty array when none exist; start and end times are in nanoseconds
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [Get the agent graph](/docs/productions/api-reference/preview/en/agent-api-server/get-agent-graph): Return an object containing dotSrc; dark_mode defaults to false. Return an empty object if no graph is available
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [Get an event graph](/docs/productions/api-reference/preview/en/agent-api-server/get-event-graph): Return a DOT graph highlighting nodes associated with the event; return an empty object when the event or graph is unavailable
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [Create a session using a path ID](/docs/productions/api-reference/preview/en/agent-api-server/create-session-with-id): Deprecated; use Create a session with sessionId in the body. This endpoint accepts the initial state directly as its body
+- [Create an evaluation set using a path ID](/docs/productions/api-reference/preview/en/agent-api-server/create-eval-set-legacy): Create an empty set using the path ID; success returns JSON null
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [List evaluation sets as an array](/docs/productions/api-reference/preview/en/agent-api-server/list-eval-sets-legacy): Return an array of evaluation set IDs
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [Run an evaluation using the legacy path](/docs/productions/api-reference/preview/en/agent-api-server/run-evaluation-legacy): Return the per-case evaluation results as an array
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [List evaluation results as an array](/docs/productions/api-reference/preview/en/agent-api-server/list-eval-results-legacy): Return an array of evaluation result IDs
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [Get an evaluation result using the legacy path](/docs/productions/api-reference/preview/en/agent-api-server/get-eval-result-legacy): Read a saved evaluation result using the legacy result model
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [Add a session using the compatibility path](/docs/productions/api-reference/preview/en/agent-api-server/add-session-to-eval-set-legacy): Equivalent to the hyphenated Add a session as an evaluation case endpoint
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [Get a case using the compatibility path](/docs/productions/api-reference/preview/en/agent-api-server/get-eval-case-legacy): Equivalent to the hyphenated Get an evaluation case endpoint
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [Update a case using the compatibility path](/docs/productions/api-reference/preview/en/agent-api-server/update-eval-case-legacy): Equivalent to the hyphenated Update an evaluation case endpoint
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [Delete a case using the compatibility path](/docs/productions/api-reference/preview/en/agent-api-server/delete-eval-case-legacy): Equivalent to the hyphenated Delete an evaluation case endpoint
+
+Available only with the development UI enabled, such as `veadk web` or `adk api_server --with_ui`; the default `adk api_server` does not expose this endpoint
+- [Harness Runtime overview](/docs/productions/api-reference/preview/en/harness-runtime/overview)
+- [Built-in tools](/docs/productions/api-reference/preview/en/harness-runtime/tools)
+- [Invoke Harness](/docs/productions/api-reference/preview/en/harness-runtime/invoke): Available only on KeyAuth deployments; waits for completion and returns JSON. Shared OAuth deployments do not expose this endpoint. Overrides apply only to this request, with omitted fields inherited from deployment; `harness_merge` and `harness_enhance` are not supported
+
+`tools` and `skills` append to existing configuration. `mcp_servers` replaces the full list, and an empty list clears MCP for this request. Execution failures can still return HTTP 200; inspect `error`, which is null on success. MCP-only overrides may leave `overwrite` false
+- [Compatibility invocation](/docs/productions/api-reference/preview/en/harness-runtime/invoke-compatible): Return results over SSE. Use prompt from a JSON object when present; other JSON values are converted to text, while non-JSON bodies are treated as raw text. User and session IDs come from request headers, defaulting to agentkit_user and an empty string; explicitly provide both
+
+The endpoint checks and creates the session automatically. The application is selected from the loaded agent, so no application name is needed in the body. It supports per-request `harness.mcp_servers` overrides but does not apply other Harness overrides. Errors after streaming starts are returned as error events
+- [Run an agent](/docs/productions/api-reference/preview/en/harness-runtime/run): Wait for completion and return all events as a JSON array. Create a session under harness_agent first. General Harness overrides are not supported; harness.mcp_servers can replace the remote MCP servers for this request. streaming does not change the JSON response format
+- [Run Harness with SSE](/docs/productions/api-reference/preview/en/harness-runtime/run-sse): Without general Harness overrides, stream agent events over SSE. `streaming` defaults to false; set it to true for incremental model output. Create a session under harness_agent first. MCP-only overrides preserve the normal streaming behavior
+
+KeyAuth deployments support general `harness` overrides. This path waits for completion and returns a single SSE event; `streaming` does not enable incremental output. General overrides read only text from `new_message.parts`; `state_delta` and `invocation_id` are not applied on that path
+
+Shared OAuth deployments support MCP-only overrides, not general model, tool, or instruction overrides. Failures can appear inside the SSE stream as `data: {"error":"..."}`, so HTTP 200 does not establish invocation success. Use `curl -N` for live output
+- [Scheduled task overview](/docs/productions/api-reference/preview/en/harness-runtime/cronjobs/overview)
+- [Get scheduler status](/docs/productions/api-reference/preview/en/harness-runtime/cronjobs/status): Inspect scheduling, running execution count, and the most recent scan on the replica serving this request
+- [Create a scheduled task](/docs/productions/api-reference/preview/en/harness-runtime/cronjobs/create): Create a recurring or one-time task and return its definition and state
+- [List scheduled tasks](/docs/productions/api-reference/preview/en/harness-runtime/cronjobs/list): Read task definitions and current state with cursor pagination
+- [Get a scheduled task](/docs/productions/api-reference/preview/en/harness-runtime/cronjobs/get): Read a task definition, its current execution, and a summary of its most recent completed execution
+- [Pause a scheduled task](/docs/productions/api-reference/preview/en/harness-runtime/cronjobs/pause): Prevent future starts and cancel queued execution; an execution already running continues
+- [Resume a scheduled task](/docs/productions/api-reference/preview/en/harness-runtime/cronjobs/resume): Resume a paused task and calculate its next occurrence from the current time
+- [List execution history](/docs/productions/api-reference/preview/en/harness-runtime/cronjobs/runs): Read persisted execution records, newest scheduled occurrence first
+- [Get an execution result](/docs/productions/api-reference/preview/en/harness-runtime/cronjobs/result): Read the current state or completed result of an execution
+- [Cancel an execution](/docs/productions/api-reference/preview/en/harness-runtime/cronjobs/cancel): Cancel queued execution or request cancellation of a running execution
+- [Health check](/docs/productions/api-reference/preview/en/harness-runtime/health): Check server availability; a successful response has status set to ok
+- [Get server version](/docs/productions/api-reference/preview/en/harness-runtime/version): Return the Google ADK version, implementation language, and language version
+- [List applications](/docs/productions/api-reference/preview/en/harness-runtime/list-apps): Return application names by default; detailed=true returns an object containing app details in apps
+- [Get application information](/docs/productions/api-reference/preview/en/harness-runtime/get-app-info): Experimental endpoint returning application and root-agent information; returns 400 when the root agent is not an LlmAgent
+- [Create a session](/docs/productions/api-reference/preview/en/harness-runtime/create-session): The request body is optional; omit sessionId to generate an ID, or provide initial state and events
+- [List sessions](/docs/productions/api-reference/preview/en/harness-runtime/list-sessions): List sessions for the application and user, excluding sessions created by evaluation runs
+- [Get a session](/docs/productions/api-reference/preview/en/harness-runtime/get-session): Return session state and events; returns 404 when the session does not exist
+- [Update session state](/docs/productions/api-reference/preview/en/harness-runtime/update-session): Apply stateDelta and save a state-update event without running the agent
+- [Delete a session](/docs/productions/api-reference/preview/en/harness-runtime/delete-session): Delete the session for the application and user; success returns JSON null
+- [Save an artifact](/docs/productions/api-reference/preview/en/harness-runtime/save-artifact): Save a new artifact version from a Part payload and return its version, URI, and metadata
+- [List artifacts](/docs/productions/api-reference/preview/en/harness-runtime/list-artifacts): Return artifact names for the session
+- [Get the latest artifact](/docs/productions/api-reference/preview/en/harness-runtime/get-artifact): Return the latest artifact as a Part when version is omitted, or the selected version when the version query parameter is supplied; a missing artifact or version returns 404
+- [List artifact versions](/docs/productions/api-reference/preview/en/harness-runtime/list-artifact-versions): Return the artifact version numbers
+- [Get an artifact version](/docs/productions/api-reference/preview/en/harness-runtime/get-artifact-version): Read artifact content by version number; returns 404 when it does not exist
+- [List artifact version metadata](/docs/productions/api-reference/preview/en/harness-runtime/list-artifact-metadata): Return metadata for all versions; createTime is a Unix timestamp in seconds
+- [Get artifact version metadata](/docs/productions/api-reference/preview/en/harness-runtime/get-artifact-metadata): Return the URI, creation time, MIME type, and custom metadata for a version
+- [Delete an artifact](/docs/productions/api-reference/preview/en/harness-runtime/delete-artifact): Delete the artifact and its versions; success returns JSON null
+- [Add a session to memory](/docs/productions/api-reference/preview/en/harness-runtime/update-memory): Add the session identified by sessionId to the configured memory service; success returns JSON null
+- [Create an evaluation set](/docs/productions/api-reference/preview/en/harness-runtime/create-eval-set): Create an empty evaluation set using evalSet.eval_set_id. This endpoint does not import eval_cases from the request; add cases through the corresponding endpoint
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [List evaluation sets](/docs/productions/api-reference/preview/en/harness-runtime/list-eval-sets): Return evalSetIds; the array is empty when the application has no evaluation sets
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [Add a session as an evaluation case](/docs/productions/api-reference/preview/en/harness-runtime/add-session-to-eval-set): Convert an existing session into a case identified by evalId; success returns JSON null
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [List evaluation cases](/docs/productions/api-reference/preview/en/harness-runtime/list-eval-cases): Return case IDs in sorted order; this endpoint currently only supports the underscore path shown here
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [Get an evaluation case](/docs/productions/api-reference/preview/en/harness-runtime/get-eval-case): Return the evaluation case; returns 404 when the set or case does not exist
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [Update an evaluation case](/docs/productions/api-reference/preview/en/harness-runtime/update-eval-case): Replace the case; evalId in the body must not conflict with the path ID; success returns JSON null
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [Delete an evaluation case](/docs/productions/api-reference/preview/en/harness-runtime/delete-eval-case): Delete the case from the evaluation set; success returns JSON null
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [Run an evaluation](/docs/productions/api-reference/preview/en/harness-runtime/run-evaluation): Select cases with evalCaseIds; omission or an empty array falls back to evalIds. All cases are evaluated when neither selects cases. evalMetrics is required; the response includes per-case status and metric results
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [List evaluation results](/docs/productions/api-reference/preview/en/harness-runtime/list-eval-results): Return saved evaluation result IDs for the application
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [Get an evaluation result](/docs/productions/api-reference/preview/en/harness-runtime/get-eval-result): Read a saved evaluation result; returns 404 when it does not exist
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [List evaluation metrics](/docs/productions/api-reference/preview/en/harness-runtime/list-eval-metrics): Return available metrics and criterion information; evaluation dependencies must be installed
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [Get an event trace](/docs/productions/api-reference/preview/en/harness-runtime/get-event-trace): Return the event trace attributes; returns 404 when the current server has no matching trace
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [Get session traces](/docs/productions/api-reference/preview/en/harness-runtime/get-session-trace): Return trace spans for the session, or an empty array when none exist; start and end times are in nanoseconds
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [Get the agent graph](/docs/productions/api-reference/preview/en/harness-runtime/get-agent-graph): Return an object containing dotSrc; dark_mode defaults to false. Return an empty object if no graph is available
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [Get an event graph](/docs/productions/api-reference/preview/en/harness-runtime/get-event-graph): Return a DOT graph highlighting nodes associated with the event; return an empty object when the event or graph is unavailable
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [Create a session using a path ID](/docs/productions/api-reference/preview/en/harness-runtime/create-session-with-id): Deprecated; use Create a session with sessionId in the body. This endpoint accepts the initial state directly as its body
+- [Create an evaluation set using a path ID](/docs/productions/api-reference/preview/en/harness-runtime/create-eval-set-legacy): Create an empty set using the path ID; success returns JSON null
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [List evaluation sets as an array](/docs/productions/api-reference/preview/en/harness-runtime/list-eval-sets-legacy): Return an array of evaluation set IDs
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [Run an evaluation using the legacy path](/docs/productions/api-reference/preview/en/harness-runtime/run-evaluation-legacy): Return the per-case evaluation results as an array
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [List evaluation results as an array](/docs/productions/api-reference/preview/en/harness-runtime/list-eval-results-legacy): Return an array of evaluation result IDs
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [Get an evaluation result using the legacy path](/docs/productions/api-reference/preview/en/harness-runtime/get-eval-result-legacy): Read a saved evaluation result using the legacy result model
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [Add a session using the compatibility path](/docs/productions/api-reference/preview/en/harness-runtime/add-session-to-eval-set-legacy): Equivalent to the hyphenated Add a session as an evaluation case endpoint
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [Get a case using the compatibility path](/docs/productions/api-reference/preview/en/harness-runtime/get-eval-case-legacy): Equivalent to the hyphenated Get an evaluation case endpoint
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [Update a case using the compatibility path](/docs/productions/api-reference/preview/en/harness-runtime/update-eval-case-legacy): Equivalent to the hyphenated Update an evaluation case endpoint
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [Delete a case using the compatibility path](/docs/productions/api-reference/preview/en/harness-runtime/delete-eval-case-legacy): Equivalent to the hyphenated Delete an evaluation case endpoint
+
+Exposed by the verified SDK/ADK versions for trusted development and debugging. Paths depend on the installed ADK version and should not be used as public application entry points
+- [Agent Loop Runtime overview](/docs/productions/api-reference/preview/en/agent-loop-runtime/overview)
+- [List sessions](/docs/productions/api-reference/preview/en/agent-loop-runtime/list-sessions): List all sessions and their runtime statuses for a user under `harness_agent`. Returns HTTP 200 with `[]` when no sessions exist.
+- [Create a bound session](/docs/productions/api-reference/preview/en/agent-loop-runtime/create-session): Create a new session bound at the top level to a control-plane `agentId` (with optional Cloud `environmentId`, `agentVersion`, and Ark `fileIds`). Resolves and caches the snapshot without invoking the model.
+- [Create a bound session with explicit ID](/docs/productions/api-reference/preview/en/agent-loop-runtime/create-session-with-id): Create a bound session using your application's primary key as the URL path `sessionId`; any additional non-binding top-level keys are stored as initial custom `state`. Returns HTTP 409 if the session ID already exists.
+- [Get session details](/docs/productions/api-reference/preview/en/agent-loop-runtime/get-session): Retrieve `status`, pinned bindings (`state.agentId` and `state.agentVersion`), and complete ordered `events` for a session—used to restore chat UIs or verify whether an interrupted turn persisted.
+- [Update session state](/docs/productions/api-reference/preview/en/agent-loop-runtime/update-session): Merge custom business keys into `session.state` without running the model (server-managed binding keys cannot be altered).
+- [Delete a session](/docs/productions/api-reference/preview/en/agent-loop-runtime/delete-session): Permanently delete the specified session and its stored conversation events; subsequent reads return HTTP 404.
+- [Stream an agent turn](/docs/productions/api-reference/preview/en/agent-loop-runtime/run-sse): Standard Direct mode conversation endpoint: run agent reasoning and tool loops in an existing session over `text/event-stream`, supporting `refreshSnapshot` upgrades, per-turn `harness` overrides, and terminal `callbackUrl` webhooks.
+- [Queue a follow-up message](/docs/productions/api-reference/preview/en/agent-loop-runtime/followup): While `/run_sse` is active, enqueue a follow-up message without interrupting current reasoning or tools (up to 5 unapplied inputs; HTTP 429 when full). Execution continues over the open `/run_sse` stream. Accepts camelCase fields strictly.
+- [Steer an active run](/docs/productions/api-reference/preview/en/agent-loop-runtime/steer): Immediately cancel active generation and tool waits, repair unfinished tool calls with `<interrupt>`, and continue on the open `/run_sse` stream. Supply exactly one of `newMessage` or `queuedRequestId`.
+- [Abort an active run](/docs/productions/api-reference/preview/en/agent-loop-runtime/abort): Stop active model generation and tool dispatch, cancel unapplied `followup` items, close unfinished tool calls with `<interrupt>`, release the session lock, and end the `/run_sse` stream without deleting the session.
+- [Get run and queue status](/docs/productions/api-reference/preview/en/agent-loop-runtime/queue-status): Inspect control capabilities, `activeRun`, `lastRun`, history `cleanupState`, and `pendingInputs` via `POST` (`GET` returns 405). Note: an empty `pendingInputs` array does not mean execution ended—check `activeRun == null` to confirm the session lock is released.
+- [Upload a session sandbox file](/docs/productions/api-reference/preview/en/agent-loop-runtime/upload-file): Atomically upload a single file (≤ 8 MiB; total multipart body ≤ 9 MiB) into the session's cloud sandbox directory without overwriting existing files (returns HTTP 409 on filename conflict).
+- [List session sandbox files](/docs/productions/api-reference/preview/en/agent-loop-runtime/list-files): List files and directories under a path in the session's cloud sandbox (up to 1,000 items).
+- [Download a session sandbox file](/docs/productions/api-reference/preview/en/agent-loop-runtime/download-file): Stream-download a file from the session's cloud sandbox as `application/octet-stream` without an 8 MiB size cap; single-range `Range` requests return HTTP 206.
+- [Managed Session API overview](/docs/productions/api-reference/preview/en/managed-sessions/overview)
+- [Create a managed session](/docs/productions/api-reference/preview/en/managed-sessions/create-session): Create a managed session and freeze the selected agent revision snapshot. Supply `x-ark-key-name` when targeting `agentkit_runtime`.
+- [List managed sessions](/docs/productions/api-reference/preview/en/managed-sessions/list-sessions): List managed sessions with cursor pagination, excluding archived sessions by default in descending creation time order.
+- [Get a managed session](/docs/productions/api-reference/preview/en/managed-sessions/get-session): Retrieve current status, timing statistics, and the frozen agent snapshot of a managed session by ID (including archived sessions).
+- [Update a managed session](/docs/productions/api-reference/preview/en/managed-sessions/update-session): Modify title, custom metadata, or session-scoped tool and MCP lists on an unarchived session. Recommended while `status` is `idle`; model, system instructions, and pinned revision are immutable.
+- [Archive a managed session](/docs/productions/api-reference/preview/en/managed-sessions/archive-session): Stop queued, claimed, and running Work, record `archived_at`, and retain session events for read-only auditing (cannot be unarchived).
+- [Delete a managed session](/docs/productions/api-reference/preview/en/managed-sessions/delete-session): Terminate active Work and permanently delete the managed session record without affecting shared Agent, Environment, or Runtime resources.
+- [List session resources](/docs/productions/api-reference/preview/en/managed-sessions/list-resources): Return frozen resource declarations saved on the session (such as expanded OpenViking memory context metadata, without plaintext secrets).
+- [Send session events](/docs/productions/api-reference/preview/en/managed-sessions/send-events): Append one or more `user.message` or tool-result events to the session and schedule downstream Work in the same database transaction.
+- [List session events](/docs/productions/api-reference/preview/en/managed-sessions/list-events): Query persisted session event history with sequence-ordered pagination.
+- [Stream session events](/docs/productions/api-reference/preview/en/managed-sessions/stream-events): Replay persisted events after a sequence offset and stream live updates over `text/event-stream`. Emits comment heartbeats every 15s while idle and closes after 5 minutes without changing session state; reconnect using the latest persisted `id` and detect turn completion via `session.status_idle`.
+- [Overview](/docs/productions/best-practices/preview/en/index)
+- [Create and stream chat with an agent](/docs/productions/best-practices/preview/en/direct-mode/quickstart-and-run-sse)
+- [Queue, steer, and abort active runs](/docs/productions/best-practices/preview/en/direct-mode/run-control-and-webhooks)
+- [Cloud sandbox and session files](/docs/productions/best-practices/preview/en/direct-mode/sandbox-and-files)
+- [Skills, MCP, and dynamic configuration](/docs/productions/best-practices/preview/en/direct-mode/skills-mcp-and-config)
+- [Managed sessions and event streaming](/docs/productions/best-practices/preview/en/queue-selfhosted/quickstart-and-sessions)
+- [Deploy self-hosted Dispatchers](/docs/productions/best-practices/preview/en/queue-selfhosted/dispatcher-deployments)
+- [Multi-agent orchestration on an exclusive gateway](/docs/productions/best-practices/preview/en/direct-mpa/architecture-and-deployment)
+- [Queue Cloud platform-managed mode](/docs/productions/best-practices/preview/en/advanced/queue-cloud-mode)
+- [Version-pinned automated deployments](/docs/productions/best-practices/preview/en/advanced/scheduled-deployments)
+- [Session persistence, concurrency, and IAM](/docs/productions/best-practices/preview/en/advanced/production-operations)

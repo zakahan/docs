@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime-BWaJ3C7D.js";import"./index-CjcdY6m4.js";import{DevPanelBody as t}from"./DevPanelBody-e7U_-608.js";import"./api-reference-C5cqziLJ.js";import{xi as n}from"./initial-vendor-DBaHg7Zb.js";var r=e(n());function i({openApiReferenceData:e,...n}){return(0,r.jsx)(t,{...n,themeVersion:2})}export{i as default};
